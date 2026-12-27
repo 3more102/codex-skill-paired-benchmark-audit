@@ -1,0 +1,139 @@
+{
+  "correctness_failed_pairs": [],
+  "criteria": {
+    "alpha": "0.05",
+    "declared_pairs": 12,
+    "minimum_speedup": "1.1"
+  },
+  "failures": [],
+  "limitation": "Conditional evidence on supplied independent paired measurements; not a runtime, deployment or hardware validation.",
+  "order_counts": {
+    "AB": 6,
+    "BA": 6
+  },
+  "pairs": [
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "105",
+      "candidate_check": "PASS",
+      "candidate_ms": "84",
+      "order": "AB",
+      "pair": 1,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "110",
+      "candidate_check": "PASS",
+      "candidate_ms": "88",
+      "order": "BA",
+      "pair": 2,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "115",
+      "candidate_check": "PASS",
+      "candidate_ms": "92",
+      "order": "AB",
+      "pair": 3,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "120",
+      "candidate_check": "PASS",
+      "candidate_ms": "96",
+      "order": "BA",
+      "pair": 4,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "125",
+      "candidate_check": "PASS",
+      "candidate_ms": "100",
+      "order": "AB",
+      "pair": 5,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "130",
+      "candidate_check": "PASS",
+      "candidate_ms": "104",
+      "order": "BA",
+      "pair": 6,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "135",
+      "candidate_check": "PASS",
+      "candidate_ms": "108",
+      "order": "AB",
+      "pair": 7,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "140",
+      "candidate_check": "PASS",
+      "candidate_ms": "112",
+      "order": "BA",
+      "pair": 8,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "145",
+      "candidate_check": "PASS",
+      "candidate_ms": "116",
+      "order": "AB",
+      "pair": 9,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "150",
+      "candidate_check": "PASS",
+      "candidate_ms": "120",
+      "order": "BA",
+      "pair": 10,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "155",
+      "candidate_check": "PASS",
+      "candidate_ms": "124",
+      "order": "AB",
+      "pair": 11,
+      "paired_speedup": "1.25"
+    },
+    {
+      "baseline_check": "PASS",
+      "baseline_ms": "160",
+      "candidate_check": "PASS",
+      "candidate_ms": "128",
+      "order": "BA",
+      "pair": 12,
+      "paired_speedup": "1.25"
+    }
+  ],
+  "status": "PASS",
+  "timing_statistics": {
+    "above_threshold": 12,
+    "below_threshold": 0,
+    "equal_threshold": 0,
+    "max_speedup": "1.25",
+    "median_speedup": "1.25",
+    "min_speedup": "1.25",
+    "one_sided_sign_test_exact": "1/4096",
+    "one_sided_sign_test_p": "0.000244140625",
+    "order_median_speedup": {
+      "AB": "1.25",
+      "BA": "1.25"
+    }
+  }
+}

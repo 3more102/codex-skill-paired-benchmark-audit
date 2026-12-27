@@ -1,0 +1,25 @@
+test_bad_alpha (test_cli.TestAudit.test_bad_alpha) ... ok
+test_bad_check_value (test_cli.TestAudit.test_bad_check_value) ... ok
+test_bad_speedup_threshold (test_cli.TestAudit.test_bad_speedup_threshold) ... ok
+test_correctness_failure_withholds_stats (test_cli.TestAudit.test_correctness_failure_withholds_stats) ... ok
+test_duplicate_id (test_cli.TestAudit.test_duplicate_id) ... ok
+test_extra_column (test_cli.TestAudit.test_extra_column) ... ok
+test_extra_trial (test_cli.TestAudit.test_extra_trial) ... ok
+test_extreme_finite_times (test_cli.TestAudit.test_extreme_finite_times) ... ok
+test_independent_bruteforce_sign_test (test_cli.TestAudit.test_independent_bruteforce_sign_test) ... ok
+test_missing_trial (test_cli.TestAudit.test_missing_trial) ... ok
+test_nonfinite (test_cli.TestAudit.test_nonfinite) ... ok
+test_one_order_group_median_gate (test_cli.TestAudit.test_one_order_group_median_gate) ... ok
+test_positive_exact_and_repeat (test_cli.TestAudit.test_positive_exact_and_repeat) ... ok
+test_regression_one_outlier_does_not_rescue (test_cli.TestAudit.test_regression_one_outlier_does_not_rescue) ... ok
+test_ties_are_nonwins (test_cli.TestAudit.test_ties_are_nonwins) ... ok
+test_too_few_declared_pairs (test_cli.TestAudit.test_too_few_declared_pairs) ... ok
+test_unbalanced_order (test_cli.TestAudit.test_unbalanced_order) ... ok
+test_unknown_order (test_cli.TestAudit.test_unknown_order) ... ok
+test_wrong_header (test_cli.TestAudit.test_wrong_header) ... ok
+test_zero_time (test_cli.TestAudit.test_zero_time) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.517s
+
+OK
